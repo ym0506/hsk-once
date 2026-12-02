@@ -1,0 +1,2691 @@
+[
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 1,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x3f0af184d4def45910f8ce5ebf0115741badff01364f80c3651f9b779d078a1c",
+        "block": "36507082"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-1/buy#1: confirmed in block 36507082"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 1,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x0099271c888e0ffdd09fb44ad6331684ce4f46f8075ff88adc5ff77655ddc859",
+        "block": "36507082"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-1/buy#1: confirmed in block 36507082"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 1,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xcfb82b5f8598dba550c9dff22ae73101d8f5fe0d006e273fc630058dc1023188",
+        "block": "36507082"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-1/buy#1: confirmed in block 36507082"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 2,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xe3da64cd528cb907ce5da555dcdd9e1dc7d8082c664a8361f1df81346cf6bab4",
+        "block": "36507090"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-2/buy#1: confirmed in block 36507090"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 2,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x9c05161b37e22c4a84d02862e6fbe944cd13dcbe4b58d3fa8c56ef7583908ceb",
+        "block": "36507090"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-2/buy#1: confirmed in block 36507090"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 2,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xaa5589213dd3014389eeffc395e0f0dd0f2dc01d09edb00fac66b94f5994fc9b",
+        "block": "36507090"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-2/buy#1: confirmed in block 36507090"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 3,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x88864b8e6f4900c4f9cc4e3d5919acd68522daab47619fe41b8a7b1b9b2f97d3",
+        "block": "36507098"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-3/buy#1: confirmed in block 36507098"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 3,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x704eb3fce0c0bb46676c382bab1b94a39fce5505189f28f16ca8152669bad984",
+        "block": "36507098"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-3/buy#1: confirmed in block 36507098"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 3,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x19445eeb1b8ffa90d42a0b60e7ee9dbec7d34c303da6a413ef124000d18af79a",
+        "block": "36507098"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-3/buy#1: confirmed in block 36507098"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 4,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x55e2dd03073322876cb66d5154104085015bcff937e1db6399f96c606f6757cd",
+        "block": "36507106"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-4/buy#1: confirmed in block 36507106"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 4,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xaaa41f7909144e87eafbe7f19448504aedffa021be245bc1e8307939f393f565",
+        "block": "36507106"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-4/buy#1: confirmed in block 36507106"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 4,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x589b0ab8598a5e4df6e9267e1319b5a93b85ef1dc104439f36ee94ca845020a7",
+        "block": "36507106"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-4/buy#1: confirmed in block 36507106"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 5,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xcdc2e7d3376af969466f058291c0899490c2b89db81a85fc2581158df8d6611f",
+        "block": "36507114"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-5/buy#1: confirmed in block 36507114"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 5,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xfcf8dd4a40de0970c6216698e3fc3868d22defb108c4e178ddd6b5ba0c69b117",
+        "block": "36507114"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-5/buy#1: confirmed in block 36507114"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 5,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x2772b853f1ded876506304497f85299a2afc6b4d9a452f1b3930c2b6d41e8168",
+        "block": "36507114"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-5/buy#1: confirmed in block 36507114"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 6,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x2358cb018eef60f082930cc57cefb540dc042caa713fa3091ebf91dd3c5a9e20",
+        "block": "36507122"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-6/buy#1: confirmed in block 36507122"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 6,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xa3b52ab4bfdf3b20c5aad6f4b19a475cbf7bd64712c0aacebab56130f99ba1b7",
+        "block": "36507122"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-6/buy#1: confirmed in block 36507122"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 6,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xf48f8432d8beab5b4c9c61adfcff4efcf226dfc530570d8ff0f8c9dc9d97800f",
+        "block": "36507122"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-6/buy#1: confirmed in block 36507122"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 7,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xf9ff0329e554806d63063e299a55c37e7bff0bed3edf83eb141ffc9c40378670",
+        "block": "36507130"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-7/buy#1: confirmed in block 36507130"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 7,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x689c3dce4949dc67dd43781ee16a58afaa3392cd3b5893df77c5abba68c6b89b",
+        "block": "36507130"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-7/buy#1: confirmed in block 36507130"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 7,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x375840d613bcb058352112443ea803ca64a5499fb2adb71cb64fb2154970bab4",
+        "block": "36507130"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-7/buy#1: confirmed in block 36507130"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 8,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x7d0f20f401bcbaedb6be003457fc80fe48f43b9ae1e769d658d327620064bc35",
+        "block": "36507138"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-8/buy#1: confirmed in block 36507138"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 8,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x5775292988fe3e4a71d26c5ed1f049681f6637f011328359ad0ae7e1bd509269",
+        "block": "36507138"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-8/buy#1: confirmed in block 36507138"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 8,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x7cef0ed4246cb3a0b9b0c464d96f2f8c425be539b9135242ab6ce912dfaeab5e",
+        "block": "36507138"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-8/buy#1: confirmed in block 36507138"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 9,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x59409b94dc048ec38a8f9c296c4d510e61d954d9c378c46479770f0729085627",
+        "block": "36507146"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-9/buy#1: confirmed in block 36507146"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 9,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xa0fac40e0caab728101e854b177936b939470293a19dfe0e3521ae9a4b36778e",
+        "block": "36507146"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-9/buy#1: confirmed in block 36507146"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 9,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xea1d6ee50aef423820f369e78b3b7a0fe8265e48207c53e81be6c1d5e40f6065",
+        "block": "36507146"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-9/buy#1: confirmed in block 36507146"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "none",
+    "trial": 10,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x0333b91bbe3e64caf821cc89cbd078aac2f96b16baa15010d399761c8ef35218",
+        "block": "36507154"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] none-10/buy#1: confirmed in block 36507154"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "none",
+    "trial": 10,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x6694f612b139e11db7edd86da3c68ab5fa1a657503166fe26b86f533b80ec033",
+        "block": "36507154"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] none-10/buy#1: confirmed in block 36507154"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "none",
+    "trial": 10,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xe044aea330acf1642c0dfbeb3ffd98be0ff063708f25a1375b6d52c0c02c5c16",
+        "block": "36507154"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] none-10/buy#1: confirmed in block 36507154"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 1,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x8be3079de92519c2c82e42f0ca75ff44cde97d238a78cbb2cda2f618085de9b0",
+        "block": "36507162"
+      },
+      {
+        "tx": "0xcfed7bc3d238be443d7d64c0521f406f67cbd4c70179888e3ff1fd036f543c5a",
+        "block": "36507164"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-1/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-1/buy#2: confirmed in block 36507164"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 1,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x481027dc8f5f931ddea3a5545cc9baf86e594462708514485868eb9325754add",
+        "block": "36507162"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-1/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-1/buy#1: confirmed in block 36507162"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 1,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x2e41e0dd7d9de0291f52e5bbc588e1885c3176ea20a0a0db27bed2fedbd107a5",
+        "block": "36507162"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-1/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-1/buy#1: confirmed in block 36507162"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 2,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x3827ed845e6e278e5fa863beb3dc09a36d0fea42a11261e1312c4751ac896ec1",
+        "block": "36507171"
+      },
+      {
+        "tx": "0x9b662d2798aa08dac19822f5500fe9c74f85fcdb3792198de495f844e1e14193",
+        "block": "36507174"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-2/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-2/buy#2: confirmed in block 36507174"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 2,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xd2bafbdd4679a542c427864ac6cc970783ff44c440f31b5ce5f60532e516aadb",
+        "block": "36507171"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-2/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-2/buy#1: confirmed in block 36507171"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 2,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xf891e4f577e8a343fdeaace25d4434687c36098f0aba9082119aaa01d956cab7",
+        "block": "36507172"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-2/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-2/buy#1: confirmed in block 36507172"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 3,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xcda35da39c4bef5c01a122389c60015829a04418cd580e11b3e6c6c816a4ce20",
+        "block": "36507181"
+      },
+      {
+        "tx": "0x49e2cfaeca6331b6eda9abb0264ddcad2ee2daa3f91f1167a9e91bfc0cebff83",
+        "block": "36507183"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-3/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-3/buy#2: confirmed in block 36507183"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 3,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x7bfcf53062061214751961dbe7ddbdaa0498541ad0b485f73014fc43634ef5ca",
+        "block": "36507181"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-3/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-3/buy#1: confirmed in block 36507181"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 3,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xc1f4c8c8570072b2d0aef2487c5e7c7836f57a755235842a4057a4b215d9b103",
+        "block": "36507181"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-3/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-3/buy#1: confirmed in block 36507181"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 4,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x882e48bb8ad8d1a981cb685970c61df66dd88a70166698a4deafa002e8ff51de",
+        "block": "36507190"
+      },
+      {
+        "tx": "0xd9d935489d12f73079ada55379d5e2016e3ef5cf2d998601d10eea5335cd7613",
+        "block": "36507193"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-4/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-4/buy#2: confirmed in block 36507193"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 4,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x6ed2f5213600d29aa6660c84e626c04fa6debc64726107241e4dc78f82b7f3eb",
+        "block": "36507190"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-4/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-4/buy#1: confirmed in block 36507190"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 4,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x0d4d6653e14fc0789ffda6f6014665c92497b4af7c06fea31c6cd82b638c5709",
+        "block": "36507190"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-4/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-4/buy#1: confirmed in block 36507190"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 5,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xe37018a8f4738aa6187d9b1baa8dd98a455a62d938d0ff6b3bcbe13250d02b6c",
+        "block": "36507200"
+      },
+      {
+        "tx": "0xeaefee934a5560ac17600f8f7519b98056c667342b62fd64657f7aa63dd29f8b",
+        "block": "36507202"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-5/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-5/buy#2: confirmed in block 36507202"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 5,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x15eac5aa8d1f3c868cd219c26d8466f29d479bde02c7fb89149ed95c8ebf57b4",
+        "block": "36507200"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-5/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-5/buy#1: confirmed in block 36507200"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 5,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x088df264a0ed43c6184cb01e90c5532dd32317cb25a533252caaf26de09ea5bc",
+        "block": "36507200"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-5/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-5/buy#1: confirmed in block 36507200"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 6,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xe82559efd96cc199def4f5f31aa6d0ae7d771fe7f91212ad7222d9579635ff89",
+        "block": "36507209"
+      },
+      {
+        "tx": "0x81444788e70b71c80d34303f1e9a0a9e8399030abfb2d3104b3c5eced19e7d33",
+        "block": "36507212"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-6/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-6/buy#2: confirmed in block 36507212"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 6,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x6c6821b47816f15814341309d17164f934d5d68cba7703ebf1c0923fae4082ca",
+        "block": "36507209"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-6/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-6/buy#1: confirmed in block 36507209"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 6,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x42adf12f166619d312df30ead6553207ddfb1b9ab152335f3302617133b0d38f",
+        "block": "36507210"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-6/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-6/buy#1: confirmed in block 36507210"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 7,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x2f3443c0153e646177d0403c30ead6d6df74faa632449d0dc234166adb3f4de2",
+        "block": "36507219"
+      },
+      {
+        "tx": "0x4c75be492732bca3999c2f15e2e6b554de2a14f68c4cdceefb772b341c53c827",
+        "block": "36507221"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-7/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-7/buy#2: confirmed in block 36507221"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 7,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xc6f5cc56ea53b27eccf109fa8658a5a6424396cf82c886c62a9eda61922d85b5",
+        "block": "36507219"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-7/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-7/buy#1: confirmed in block 36507219"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 7,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x45709abccc531d1589b5d242c0ead69c30bc4815aea8f2885bdd28f37b7c5735",
+        "block": "36507219"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-7/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-7/buy#1: confirmed in block 36507219"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 8,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x5bca3e46a3f3174bb79791ec8726704df73fa69c24ad42faccd9fa9699897a29",
+        "block": "36507228"
+      },
+      {
+        "tx": "0x2293ebded831611ad2aa9271cc522ae7b57e597d19e479f5528ad99bf95b94af",
+        "block": "36507231"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-8/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-8/buy#2: confirmed in block 36507231"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 8,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x23a013c8713603aa25285ba7b3cd60cb3693a228468b3e9a251a7e1c5e3c91e6",
+        "block": "36507228"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-8/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-8/buy#1: confirmed in block 36507228"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 8,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x6e06de77f82ec3d3aa9988f81342e90013856bb83733c7b0b3a99f4f757a136f",
+        "block": "36507229"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-8/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-8/buy#1: confirmed in block 36507229"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 9,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x774792b04c4c1b5dc6a9483515626c0b86651836b16899d1a05ecb4a21661ec1",
+        "block": "36507238"
+      },
+      {
+        "tx": "0x9ecfd45aed259df4fc7506e232f5a60a256397f584b9953e1787c161ac89fb09",
+        "block": "36507241"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-9/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-9/buy#2: confirmed in block 36507241"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 9,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xfca2d3882c519881a0ad2f78352266e0253387c533120334f6e3c07def7d15fb",
+        "block": "36507238"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-9/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-9/buy#1: confirmed in block 36507238"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 9,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x48800f51cc19a4a8f267f7dc9c7a3fd516187c3d84087961e6a7ce2b64483fd9",
+        "block": "36507238"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-9/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-9/buy#1: confirmed in block 36507238"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lost-response",
+    "trial": 10,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xf2a3e0e1bf5eaa2a643d59dfd19f1052adc0311c3f28d2fe776cdb411ade04eb",
+        "block": "36507249"
+      },
+      {
+        "tx": "0xbf0ee160191007cc2ccec22724a3601d3a5f9788c37f238d3d1c601a5f5889a6",
+        "block": "36507251"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lost-response-10/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lost-response-10/buy#2: confirmed in block 36507251"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lost-response",
+    "trial": 10,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xf3c377d27317279bad266c78a35a8f12c1dc4ba818277b25471e5267e62c2a0b",
+        "block": "36507248"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lost-response-10/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lost-response-10/buy#1: confirmed in block 36507248"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lost-response",
+    "trial": 10,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xacf35048819297ed0b5ea1acf42ed7e72253359426c937946b9189f1dac747d9",
+        "block": "36507249"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lost-response-10/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lost-response-10/buy#1: confirmed in block 36507249"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 1,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xd57a36e1b3b84071ba657729d3ec6cbd9f70abd076c3c9ca5a6218dc0a67b746",
+        "block": "36507258"
+      },
+      {
+        "tx": "0x3766e16f6da32a13cfaeecba5dd6ef282aa3e61bd9498179cfcdce2914ed2d4a",
+        "block": "36507260"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-1/buy#1",
+      "[naive] crash-restart-1/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 40, tx nonce 39), outcome unknown",
+      "[naive] crash-restart-1/buy#2: confirmed in block 36507260"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 1,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x742c887a81191a61767a97a979fa8855028eb755284f5a01960d11c6d7514de6",
+        "block": "36507258"
+      },
+      {
+        "tx": "0x475f9485c2c188d972fc460fabad625936d2b3f757f081b17b22bc8a1ab1e4ad",
+        "block": "36507265"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-1/buy#1",
+      "[rebroadcast] crash-restart-1/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 29, tx nonce 28), outcome unknown",
+      "[rebroadcast] crash-restart-1/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-1/buy#2: confirmed in block 36507265"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 1,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xeba657bc52c992bb71f54c51120399a98f7a0a540ec4560447eacc980f9639fe",
+        "block": "36507258"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-1/buy#1",
+      "[guarded] crash-restart-1/buy#1: confirmed in block 36507258",
+      "[guarded] task crash-restart-1/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 2,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x5ea2010fc18d9f3cf5755a67e7f2f829af7e11ad11e74fc0074bd9d6de46cfac",
+        "block": "36507271"
+      },
+      {
+        "tx": "0x85921618de783afb617dcccf458207b657a6c0af6325a43443ee2a6102f10cbd",
+        "block": "36507272"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-2/buy#1",
+      "[naive] crash-restart-2/buy#1: confirmed in block 36507272"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 2,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x8c601c4a0d93aba9079a3a604c5f91685d8154dc0dc8dcf03817dc64d5736e8d",
+        "block": "36507272"
+      },
+      {
+        "tx": "0x456695e5c34e37eb1bff644f8eb4c6fc1be62c10e763d9b6e744d6728c69d7d1",
+        "block": "36507278"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-2/buy#1",
+      "[rebroadcast] crash-restart-2/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[rebroadcast] crash-restart-2/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-2/buy#2: confirmed in block 36507278"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 2,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x656cd4155af94f423fc493825817e6e5587421fcf2a7524529f071fd2360c9d4",
+        "block": "36507272"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-2/buy#1",
+      "[guarded] crash-restart-2/buy#1: confirmed in block 36507272",
+      "[guarded] task crash-restart-2/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 3,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x4811c97835b193c8371a2d869c5695f32edb6c114cb537caacceba28b53f9f8c",
+        "block": "36507285"
+      },
+      {
+        "tx": "0x874e081b0336d38dab1a17e694c20e2228ee26c459eb709cdc576d6f5206da2d",
+        "block": "36507287"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-3/buy#1",
+      "[naive] crash-restart-3/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 44, tx nonce 43), outcome unknown",
+      "[naive] crash-restart-3/buy#2: confirmed in block 36507287"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 3,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xeb80bb2326c41bb6e1306fa5644fd3587311df7e7a2cf7acc5e3304684d61294",
+        "block": "36507285"
+      },
+      {
+        "tx": "0xdb3677f0b7d4b872766bee212a55e48d6fcecebefdc52f7a1c162e364037442c",
+        "block": "36507291"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-3/buy#1",
+      "[rebroadcast] crash-restart-3/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 33, tx nonce 32), outcome unknown",
+      "[rebroadcast] crash-restart-3/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-3/buy#2: confirmed in block 36507291"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 3,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xe0af050a1ad358a2b679f614e99f37cee6f951a699b057d57d837c20ebfdefd8",
+        "block": "36507285"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-3/buy#1",
+      "[guarded] crash-restart-3/buy#1: confirmed in block 36507285",
+      "[guarded] task crash-restart-3/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 4,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x11b723f653c8b4a23201d1895a39e2dca3bcdfb9e441be5368cd139b9d39aa08",
+        "block": "36507298"
+      },
+      {
+        "tx": "0x572f35b9c4f0b4eb1246d4bafd15045f201143f9714fa2c411416b5b86a60fa6",
+        "block": "36507300"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-4/buy#1",
+      "[naive] crash-restart-4/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[naive] crash-restart-4/buy#2: confirmed in block 36507300"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 4,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x09a6ec3c42147dea700c942e65ee9332ab0b5d62fd10ce2f8e9ce910dc2bc1e3",
+        "block": "36507298"
+      },
+      {
+        "tx": "0xe8f20fc8197aca75a847743623913938e6cc0809ec6736cc2868ca5a2c1e2eab",
+        "block": "36507304"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-4/buy#1",
+      "[rebroadcast] crash-restart-4/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[rebroadcast] crash-restart-4/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-4/buy#2: confirmed in block 36507304"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 4,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x362f96d10e255df82196ca615d69b614a90f13a9fed941efe6b4187e21c25df0",
+        "block": "36507298"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-4/buy#1",
+      "[guarded] crash-restart-4/buy#1: confirmed in block 36507298",
+      "[guarded] task crash-restart-4/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 5,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x63912c4a131ce562ab91de97bba5bbd59e80476b4bf1ee6af9111d861010bedc",
+        "block": "36507311"
+      },
+      {
+        "tx": "0x7a4456a6b7bda6219340b556d2bf3ff40e2d69a8ad95a58ae3a12078e7e516a6",
+        "block": "36507313"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-5/buy#1",
+      "[naive] crash-restart-5/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 48, tx nonce 47), outcome unknown",
+      "[naive] crash-restart-5/buy#2: confirmed in block 36507313"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 5,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x3a250ce37afcfd5cb3579a5e36b20848628cb28a2a1d7406bbe8e83d31d35e3a",
+        "block": "36507311"
+      },
+      {
+        "tx": "0x44619c1ec7e387ca70722a42c184d592408011e0c09d096f07071f5d0469d6b9",
+        "block": "36507317"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-5/buy#1",
+      "[rebroadcast] crash-restart-5/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[rebroadcast] crash-restart-5/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-5/buy#2: confirmed in block 36507317"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 5,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x93a20aea5b0362797964de78e8bfeff33de55650928e871bc87f52b1d8bf63b8",
+        "block": "36507311"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-5/buy#1",
+      "[guarded] crash-restart-5/buy#1: confirmed in block 36507311",
+      "[guarded] task crash-restart-5/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 6,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x88fa5b0e6c8fcc35e096687c23978ba9503553b756c459f719d7f3c001cb4a12",
+        "block": "36507324"
+      },
+      {
+        "tx": "0xa814bf456f50edd7c9659708fc7f3f46b133a6106335529cc74a860f0796e11d",
+        "block": "36507326"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-6/buy#1",
+      "[naive] crash-restart-6/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[naive] crash-restart-6/buy#2: confirmed in block 36507326"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 6,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x5e5a3d92efecaa8dea50728beadbe7d91a0b9f543179dd3a0857d12db695248a",
+        "block": "36507324"
+      },
+      {
+        "tx": "0x2e7891869aa213e65bf5a310f5222489a6dd50e05e3413900a325a8c57630958",
+        "block": "36507330"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-6/buy#1",
+      "[rebroadcast] crash-restart-6/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[rebroadcast] crash-restart-6/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-6/buy#2: confirmed in block 36507330"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 6,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x98b8c1b483b4b903dd793115d45d4730469411aeae724ad251b53e6807780d44",
+        "block": "36507324"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-6/buy#1",
+      "[guarded] crash-restart-6/buy#1: confirmed in block 36507324",
+      "[guarded] task crash-restart-6/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 7,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xd6775d7c20499653d9fa9d7df99045924ceee3d8792b9a9f83f71c730cd315ec",
+        "block": "36507337"
+      },
+      {
+        "tx": "0xb235acd3087cfaded13d35fc9d4c19602b02baeb85d829e2d6c16be37229aa0d",
+        "block": "36507339"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-7/buy#1",
+      "[naive] crash-restart-7/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 52, tx nonce 51), outcome unknown",
+      "[naive] crash-restart-7/buy#2: confirmed in block 36507339"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 7,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x0da83299526ecb9e65d3007705bd53aaa67113ecaa0cff505396d126b42f8c47",
+        "block": "36507337"
+      },
+      {
+        "tx": "0x37802f804267d0a2fea12a5979f29c8ce2c34098094049f563a58ddd04eb279c",
+        "block": "36507343"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-7/buy#1",
+      "[rebroadcast] crash-restart-7/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 41, tx nonce 40), outcome unknown",
+      "[rebroadcast] crash-restart-7/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-7/buy#2: confirmed in block 36507343"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 7,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x7ee8c628351e995930d3f648f43fd34928312a20d56b803bdcef58fd3292f209",
+        "block": "36507337"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-7/buy#1",
+      "[guarded] crash-restart-7/buy#1: confirmed in block 36507337",
+      "[guarded] task crash-restart-7/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 8,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x98d6cff1f5bad6d3babee7dbed825a276961a35dd12cfc82715abfa83e89327f",
+        "block": "36507350"
+      },
+      {
+        "tx": "0x5a1fa630e245120df98477230bd6b7a990f397118414f3a70fdd0843203ae655",
+        "block": "36507351"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-8/buy#1",
+      "[naive] crash-restart-8/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[naive] crash-restart-8/buy#2: confirmed in block 36507351"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 8,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x8ff8b6819a5b847510d72c602ca3e267eb5a1a35fc59dcc967e0f7c63ee9d014",
+        "block": "36507350"
+      },
+      {
+        "tx": "0x2b83c2290d68d5756c2bb71ced70cfde279318882d339308d353a4386810ac55",
+        "block": "36507356"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-8/buy#1",
+      "[rebroadcast] crash-restart-8/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[rebroadcast] crash-restart-8/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-8/buy#2: confirmed in block 36507356"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 8,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x4368a1fd9ba1a822610ae8024a131df0ded02f17b94125fb5b8ed82ab328c227",
+        "block": "36507350"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-8/buy#1",
+      "[guarded] crash-restart-8/buy#1: confirmed in block 36507350",
+      "[guarded] task crash-restart-8/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 9,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x95a9b449eec075edc20e1daa3aa3102c0156f3f404fba978977c95c3e6e23717",
+        "block": "36507363"
+      },
+      {
+        "tx": "0x30f88896767a92a90277efca100529efed7ac4f2952ac36c3fa80937e39028b2",
+        "block": "36507364"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-9/buy#1",
+      "[naive] crash-restart-9/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[naive] crash-restart-9/buy#2: confirmed in block 36507364"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 9,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x64b941dd877704b046e873bb2d612f22ac27113700ca9376b79b152ec9e2b2a0",
+        "block": "36507363"
+      },
+      {
+        "tx": "0x87b6ea4adae81139d2bff2a0e2e12944777040133c1c32eaf6fc8ae9bb35e8f6",
+        "block": "36507369"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-9/buy#1",
+      "[rebroadcast] crash-restart-9/buy#1: send error (InvalidInputRpcError: replacement transaction underpriced), outcome unknown",
+      "[rebroadcast] crash-restart-9/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-9/buy#2: confirmed in block 36507369"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 9,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x1587c03a9dfb772c661724420ead8c780e847d89e81e1d3dac7aee352e81a03a",
+        "block": "36507363"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-9/buy#1",
+      "[guarded] crash-restart-9/buy#1: confirmed in block 36507363",
+      "[guarded] task crash-restart-9/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "crash-restart",
+    "trial": 10,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xdd6a77da57880e7bc10bfb650d5a8d61a5f6e5f1872093572ca33da3a7bb7eaf",
+        "block": "36507376"
+      },
+      {
+        "tx": "0x54ea6ff95d7e29c0a9a754e441ad74f937faafce18a0f8c3337ece825140a290",
+        "block": "36507378"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[naive] crash injected after send of crash-restart-10/buy#1",
+      "[naive] crash-restart-10/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 58, tx nonce 57), outcome unknown",
+      "[naive] crash-restart-10/buy#2: confirmed in block 36507378"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "crash-restart",
+    "trial": 10,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x80da2a32aa2f32f3fe3e8657412e8a59bbe64af560dcfc6c8a1c6532116f74fd",
+        "block": "36507376"
+      },
+      {
+        "tx": "0x5d83cbe9ebfe69889192ef0ff7385b163fda15a865e6969f63ee87aa7e58a428",
+        "block": "36507383"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[rebroadcast] crash injected after send of crash-restart-10/buy#1",
+      "[rebroadcast] crash-restart-10/buy#1: send error (InvalidInputRpcError: nonce too low: next nonce 47, tx nonce 46), outcome unknown",
+      "[rebroadcast] crash-restart-10/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] crash-restart-10/buy#2: confirmed in block 36507383"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "crash-restart",
+    "trial": 10,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xb9ca4391e932e5fa991a3f05a5c9b757c6469b2c2a8e5846d6eac64e95040b2d",
+        "block": "36507376"
+      }
+    ],
+    "exitCodes": [
+      137,
+      0
+    ],
+    "log": [
+      "[guarded] crash injected after send of crash-restart-10/buy#1",
+      "[guarded] crash-restart-10/buy#1: confirmed in block 36507376",
+      "[guarded] task crash-restart-10/buy: already filled, ack"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 1,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x32c8c00520098e36e6cdd3f5ee13ae731bde0d755523acc4c27fe75169539c72",
+        "block": "36507390"
+      },
+      {
+        "tx": "0x0cc6d91c6f3d23d6070c9e88bd68ce585b5f3cc1d0479b4a31778b45c7527da5",
+        "block": "36507395"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-1/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-1/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 60, tx nonce 59), outcome unknown",
+      "[naive] lagging-rpc-1/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 60, tx nonce 59), outcome unknown",
+      "[naive] lagging-rpc-1/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 60, tx nonce 59), outcome unknown",
+      "[naive] lagging-rpc-1/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 60, tx nonce 59), outcome unknown",
+      "[naive] lagging-rpc-1/buy#6: confirmed in block 36507395"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 1,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xb5c6c1585d8440045381655aacf1f8a4de50faa6f7d70754c830edc66ac53ada",
+        "block": "36507390"
+      },
+      {
+        "tx": "0xdff11f95085bc39d335db7bfc0c76c27580c98636eb14be7272e2977d7555815",
+        "block": "36507396"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-1/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-1/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-1/buy#2: confirmed in block 36507396"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 1,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xb5cd9e76bf8220d714ffcd1ce1773f591a617d4df6629f95d2509f458c6e849c",
+        "block": "36507390"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-1/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-1/buy#1: confirmed in block 36507390"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 2,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x6b489db2df6602fd03f0599339b63e72434e9307a65ec633200df935c853ffc4",
+        "block": "36507403"
+      },
+      {
+        "tx": "0x993eedfd3c30ffb7c7a80760c2ceaa88ef617c708c3f35dda6c7a3796d1fbcf3",
+        "block": "36507409"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-2/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-2/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 62, tx nonce 61), outcome unknown",
+      "[naive] lagging-rpc-2/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 62, tx nonce 61), outcome unknown",
+      "[naive] lagging-rpc-2/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 62, tx nonce 61), outcome unknown",
+      "[naive] lagging-rpc-2/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 62, tx nonce 61), outcome unknown",
+      "[naive] lagging-rpc-2/buy#6: confirmed in block 36507409"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 2,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x8a6a39d2cf0f08a414f081a0ad1bdc6bb5ae070dd4593d1930003efae791a1f2",
+        "block": "36507403"
+      },
+      {
+        "tx": "0xc3fadaff08bed7c9096501b79e770a3943d17e14454e622499016450ed451ddd",
+        "block": "36507409"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-2/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-2/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-2/buy#2: confirmed in block 36507409"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 2,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x4d2462e264ad75bfe49bef5b4543c27b89bb8c4bf9ba8283671010d5c27d322d",
+        "block": "36507403"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-2/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-2/buy#1: confirmed in block 36507403"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 3,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x40cb92101e49b6cf04656e8bcc73b6ba490b74cb15951add29f46fd913515a2d",
+        "block": "36507416"
+      },
+      {
+        "tx": "0x8f898761d51df24e61bf4714a946f4b4ab0baabf14317131bbf33f0bfb146a2a",
+        "block": "36507421"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-3/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-3/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 64, tx nonce 63), outcome unknown",
+      "[naive] lagging-rpc-3/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 64, tx nonce 63), outcome unknown",
+      "[naive] lagging-rpc-3/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 64, tx nonce 63), outcome unknown",
+      "[naive] lagging-rpc-3/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 64, tx nonce 63), outcome unknown",
+      "[naive] lagging-rpc-3/buy#6: confirmed in block 36507421"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 3,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x64aaca93e38f8d748451354997a8410ddb2a189f120441ba163ef03e933a39aa",
+        "block": "36507416"
+      },
+      {
+        "tx": "0x0c8333783e107854a7e70ccb0842b9cdf7a5010f72f5ba3d9f32ebdeb2f566fb",
+        "block": "36507422"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-3/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-3/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-3/buy#2: confirmed in block 36507422"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 3,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x401c203dddb8ce75a4246096258504c2e3a5efedc5adc1c065e274ccab6cf828",
+        "block": "36507416"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-3/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-3/buy#1: confirmed in block 36507416"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 4,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xf74731eb2f45b99e896b6003777b7278702aaab118fb8c3f766cb87d83ad4f88",
+        "block": "36507429"
+      },
+      {
+        "tx": "0xf5e5aac6c6ef7aba1e1063c1c7404bdea1d92868fa134bc8d3a9463df8a15925",
+        "block": "36507434"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-4/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-4/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 66, tx nonce 65), outcome unknown",
+      "[naive] lagging-rpc-4/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 66, tx nonce 65), outcome unknown",
+      "[naive] lagging-rpc-4/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 66, tx nonce 65), outcome unknown",
+      "[naive] lagging-rpc-4/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 66, tx nonce 65), outcome unknown",
+      "[naive] lagging-rpc-4/buy#6: confirmed in block 36507434"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 4,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x6a4a91d95a7087cc1bd44b99224edd6f1f5fe297cdb89d116238d0aa0370c9c7",
+        "block": "36507429"
+      },
+      {
+        "tx": "0xb5c0fb9d2b21aa534f8ad1f591d4fc6758880e4f76216c28906519a226f940cf",
+        "block": "36507435"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-4/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-4/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-4/buy#2: confirmed in block 36507435"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 4,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xf25227545eaab2a98cdf6bbcb562371db4dff301f40ba75c0f0ad48b8bcca160",
+        "block": "36507429"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-4/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-4/buy#1: confirmed in block 36507429"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 5,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x43d9b56756e6137e81a7c234c8aa349801e89263ceb4778517551949781d5046",
+        "block": "36507442"
+      },
+      {
+        "tx": "0x1f39451de45c7ad3b35a73abab79561b5f4da4b3ed7d4371ccf6d511b5a157b7",
+        "block": "36507448"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-5/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-5/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 68, tx nonce 67), outcome unknown",
+      "[naive] lagging-rpc-5/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 68, tx nonce 67), outcome unknown",
+      "[naive] lagging-rpc-5/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 68, tx nonce 67), outcome unknown",
+      "[naive] lagging-rpc-5/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 68, tx nonce 67), outcome unknown",
+      "[naive] lagging-rpc-5/buy#6: confirmed in block 36507448"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 5,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x463b9c18d3dddbd57a780e01f5673ffe7a40f53ad10f72b35919abd87917f6b7",
+        "block": "36507442"
+      },
+      {
+        "tx": "0x918869501166e4b43e1e8f6dffa5a6e5af140642b67e8617a7411fbbaf71e94f",
+        "block": "36507448"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-5/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-5/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-5/buy#2: confirmed in block 36507448"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 5,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x7418791696a1d52017cd0e02605288d4725a167f1ecb22c66a5adad869244a7d",
+        "block": "36507442"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-5/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-5/buy#1: confirmed in block 36507442"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 6,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x5a9c8c67e88fc028094a2a31ad95ad348d7a003a8a7509a2dd943c49ff3f0685",
+        "block": "36507455"
+      },
+      {
+        "tx": "0x9ecc63e9c8259b4180bcf241b1ec38ab640e2108e3b895e33ba32c27f3fea54d",
+        "block": "36507461"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-6/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-6/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 70, tx nonce 69), outcome unknown",
+      "[naive] lagging-rpc-6/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 70, tx nonce 69), outcome unknown",
+      "[naive] lagging-rpc-6/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 70, tx nonce 69), outcome unknown",
+      "[naive] lagging-rpc-6/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 70, tx nonce 69), outcome unknown",
+      "[naive] lagging-rpc-6/buy#6: confirmed in block 36507461"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 6,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x6c73bd58c66e188c7b99498707439722ef5b5f5b3e617907997fc9e3a3218d7c",
+        "block": "36507455"
+      },
+      {
+        "tx": "0x5284894488f9cdcde25a8d688366bc6868d188910a929ffddada7f91a95c01ce",
+        "block": "36507461"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-6/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-6/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-6/buy#2: confirmed in block 36507461"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 6,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xbbfe72ae0e03baf89857105bba4b6f5fafc0c83c0e9de5c7d4957411c2554ebc",
+        "block": "36507455"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-6/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-6/buy#1: confirmed in block 36507455"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 7,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x09273885670ce584a09900e702cfb80238844ce69263b6ca7f3923f17b77c0a1",
+        "block": "36507468"
+      },
+      {
+        "tx": "0x03baa58600112938ea23dbe7437c18549f76719d98fa0dce3f4d49d1f3d67e9f",
+        "block": "36507473"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-7/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-7/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 72, tx nonce 71), outcome unknown",
+      "[naive] lagging-rpc-7/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 72, tx nonce 71), outcome unknown",
+      "[naive] lagging-rpc-7/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 72, tx nonce 71), outcome unknown",
+      "[naive] lagging-rpc-7/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 72, tx nonce 71), outcome unknown",
+      "[naive] lagging-rpc-7/buy#6: confirmed in block 36507473"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 7,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x157d8476d431a4fdd5d2d7c71fa7f853cc08c5ebeb30b5c15f00cbdad45b0efc",
+        "block": "36507468"
+      },
+      {
+        "tx": "0xf303358f87ff3a2ec4cadfa07b6f7e5c6b68a6a41ea600049dee82ea1dc0be8e",
+        "block": "36507474"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-7/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-7/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-7/buy#2: confirmed in block 36507474"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 7,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xac7f366f73459a21b37535318fce593fdf689a252536d25b5e25bc18fbb58b04",
+        "block": "36507468"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-7/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-7/buy#1: confirmed in block 36507468"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 8,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xa9de8941c7f0238f8f70a0ebb41a5059cf1e97d8ec5a7c200ea1b28e7cb73856",
+        "block": "36507481"
+      },
+      {
+        "tx": "0xc06b2058b5e794009395ec961af7081a96e9fcfc12c6b4ca5bee241081c1ee5b",
+        "block": "36507486"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-8/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-8/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 74, tx nonce 73), outcome unknown",
+      "[naive] lagging-rpc-8/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 74, tx nonce 73), outcome unknown",
+      "[naive] lagging-rpc-8/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 74, tx nonce 73), outcome unknown",
+      "[naive] lagging-rpc-8/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 74, tx nonce 73), outcome unknown",
+      "[naive] lagging-rpc-8/buy#6: confirmed in block 36507486"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 8,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xe64272567a7003b86fdc14baac2e8b383b00fdb527b55a56edce9119f1416ad5",
+        "block": "36507481"
+      },
+      {
+        "tx": "0x3af299f4140af2bce1d5bcec8584d02911d5f5d21d93e29d541ed031eb45c5cd",
+        "block": "36507487"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-8/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-8/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-8/buy#2: confirmed in block 36507487"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 8,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x1b7ded235185c96109064f20fbee94c229b581de8b1e4f888929225ac2b4d195",
+        "block": "36507481"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-8/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-8/buy#1: confirmed in block 36507481"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 9,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xef96618b471b3b978f14db8c4bab25295253aac813d111cca8c8181c7da00e40",
+        "block": "36507494"
+      },
+      {
+        "tx": "0xb7fe1a1bd33fa6d619954597aa88c2af11020ae718a872403be3c5f6faf8fecb",
+        "block": "36507500"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-9/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-9/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 76, tx nonce 75), outcome unknown",
+      "[naive] lagging-rpc-9/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 76, tx nonce 75), outcome unknown",
+      "[naive] lagging-rpc-9/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 76, tx nonce 75), outcome unknown",
+      "[naive] lagging-rpc-9/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 76, tx nonce 75), outcome unknown",
+      "[naive] lagging-rpc-9/buy#6: confirmed in block 36507500"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 9,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x50f03b067318ce09ad7d3e0d3f1a91307bd3de95ab640910b142a50624851c29",
+        "block": "36507494"
+      },
+      {
+        "tx": "0x1410bd7736d94a68e2cd0ff5c23bf73a8ef4a2c3338e85c00f79291cecd9ff9c",
+        "block": "36507500"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-9/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-9/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-9/buy#2: confirmed in block 36507500"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 9,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x0ad1c5d07b2276fc19e2560d0ac00c6c8b1e3146c6e23619194b3bf03e1b2f1a",
+        "block": "36507494"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-9/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-9/buy#1: confirmed in block 36507494"
+    ]
+  },
+  {
+    "variant": "naive",
+    "cond": "lagging-rpc",
+    "trial": 10,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xa5e1ece7824bb0e9e4f56d934fc289ef137a11eef32e17e2d23fb088aa1f5d13",
+        "block": "36507507"
+      },
+      {
+        "tx": "0x95c042621e81df49823c7f0d9f759fee7fcb3591a667f0ccf08a78a473314964",
+        "block": "36507512"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[naive] lagging-rpc-10/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[naive] lagging-rpc-10/buy#2: send error (InvalidInputRpcError: nonce too low: next nonce 78, tx nonce 77), outcome unknown",
+      "[naive] lagging-rpc-10/buy#3: send error (InvalidInputRpcError: nonce too low: next nonce 78, tx nonce 77), outcome unknown",
+      "[naive] lagging-rpc-10/buy#4: send error (InvalidInputRpcError: nonce too low: next nonce 78, tx nonce 77), outcome unknown",
+      "[naive] lagging-rpc-10/buy#5: send error (InvalidInputRpcError: nonce too low: next nonce 78, tx nonce 77), outcome unknown",
+      "[naive] lagging-rpc-10/buy#6: confirmed in block 36507512"
+    ]
+  },
+  {
+    "variant": "rebroadcast",
+    "cond": "lagging-rpc",
+    "trial": 10,
+    "fills": 2,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0xefd3bf5ffba3216f3b1291a118521a2eadb2f14592b390a022c9f666ecb024e4",
+        "block": "36507507"
+      },
+      {
+        "tx": "0xfa534a46165041c7ab7981da53cc162a6e41e6bc956ea2b3d56dad0495a55a60",
+        "block": "36507513"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[rebroadcast] lagging-rpc-10/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[rebroadcast] lagging-rpc-10/buy#1: no receipt, treating as not filled",
+      "[rebroadcast] lagging-rpc-10/buy#2: confirmed in block 36507513"
+    ]
+  },
+  {
+    "variant": "guarded",
+    "cond": "lagging-rpc",
+    "trial": 10,
+    "fills": 1,
+    "believed": 1,
+    "txs": [
+      {
+        "tx": "0x770977ea4464bd046e7c06f4cad17451a5a08e2d43a6798af07f0d3ce32f32a7",
+        "block": "36507507"
+      }
+    ],
+    "exitCodes": [
+      0
+    ],
+    "log": [
+      "[guarded] lagging-rpc-10/buy#1: send error (TimeoutError: The request timed out.), outcome unknown",
+      "[guarded] lagging-rpc-10/buy#1: confirmed in block 36507507"
+    ]
+  }
+]

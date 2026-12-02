@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Once · HSK testnet</title>
+<style>
+  :root { --bg:#f6f5f2; --panel:#fff; --ink:#1c1b19; --mute:#6b6862; --line:#e2dfd8; --bad:#b4321f; --good:#1f7a4d; --wait:#a86b00; --acc:#24406b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 -apple-system, "Segoe UI", system-ui, sans-serif; }
+  header { padding:14px 20px; border-bottom:1px solid var(--line); display:flex; gap:24px; align-items:baseline; flex-wrap:wrap; background:var(--panel); }
+  header h1 { font-size:18px; margin:0; }
+  header .sub { color:var(--mute); }
+  .kv { display:flex; gap:18px; flex-wrap:wrap; }
+  .kv b { font-variant-numeric: tabular-nums; }
+  main { display:grid; grid-template-columns: 1fr 1fr 360px; gap:14px; padding:14px 20px; }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; } }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px 14px; min-width:0; }
+  h2 { font-size:15px; margin:0 0 4px; }
+  .muted { color:var(--mute); font-size:12px; }
+  .big { font-size:42px; font-weight:700; font-variant-numeric: tabular-nums; line-height:1; margin:10px 0 2px; }
+  .big.bad { color:var(--bad); } .big.good { color:var(--good); }
+  .order { border-top:1px solid var(--line); padding:8px 0; }
+  .order .id { font-family: ui-monospace, Menlo, monospace; font-size:12px; }
+  .chips { display:flex; flex-wrap:wrap; gap:4px; margin-top:4px; }
+  .chip { font-size:11px; padding:1px 6px; border-radius:10px; background:#eeece7; color:var(--mute); }
+  .chip.CONFIRMED { background:#dff1e7; color:var(--good); }
+  .chip.SEND_ERROR, .chip.GAVE_UP { background:#f8e1dc; color:var(--bad); }
+  .chip.UNKNOWN, .chip.REBROADCAST { background:#f7ecd4; color:var(--wait); }
+  a { color:var(--acc); }
+  .controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; padding:0 20px; }
+  button, select, input { font:inherit; padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:var(--panel); }
+  button.primary { background:var(--acc); color:#fff; border-color:var(--acc); cursor:pointer; }
+  #chatlog { height:300px; overflow:auto; font-size:13px; white-space:pre-wrap; border:1px solid var(--line); border-radius:6px; padding:8px; background:#fbfaf8; }
+  #chatlog .you { color:var(--acc); }
+  #chatlog .sys { color:var(--mute); }
+  form { display:flex; gap:6px; margin-top:8px; }
+  form input { flex:1; }
+  .addr { font-family: ui-monospace, Menlo, monospace; font-size:11px; color:var(--mute); word-break: break-all; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Once</h1>
+  <span class="sub">An AI trading agent on HSKSwap that waits instead of buying again when it can't tell whether its last order went through. HSK Chain testnet.</span>
+  <div class="kv">
+    <span>tWHSK <b id="price">…</b> tUSDT</span>
+    <span>EMA <b id="ema">…</b></span>
+    <span>Strategy: <b id="decision">…</b></span>
+  </div>
+</header>
+<div class="controls" style="margin-top:12px">
+  <span>Same buy to both agents:</span>
+  <input id="size" type="number" step="0.1" value="0.5" style="width:80px"> tUSDT
+  <select id="fault">
+    <option value="lost-response">Fault: the node takes the order, the answer never arrives</option>
+    <option value="lagging-rpc">Fault: answer lost and the node lags 10 s</option>
+    <option value="none">No fault</option>
+  </select>
+  <button class="primary" id="go">Send</button>
+  <span class="muted" id="cmpstate"></span>
+</div>
+<main>
+  <section id="naive"></section>
+  <section id="guarded"></section>
+  <section>
+    <h2>Talk to Once</h2>
+    <div class="muted" id="chatmode">Controls the Once agent. Type <code>help</code>.</div>
+    <div id="chatlog"></div>
+    <form id="chat"><input id="msg" placeholder="status · buy 0.5 · stop-loss 3% · risk low · why"><button class="primary">Send</button></form>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let explorer = '';
+const tx = (h) => h ? `<a href="${explorer}/tx/${h}" target="_blank" rel="noopener">${h.slice(0, 10)}…</a>` : '';
+
+function agentPanel(a, fills) {
+  const n = fills ? fills.length : null;
+  const cls = n === null ? '' : n > 1 ? 'bad' : 'good';
+  const orders = a.orders.slice().reverse().map((o) => `
+    <div class="order"><span class="id">${o.orderId}</span> · ${o.kind} · nonce ${o.nonce ?? '–'} ${o.minedHash ? '· mined ' + tx(o.minedHash) : ''}
+      <div class="chips">${o.history.map((h) => `<span class="chip ${h}">${h}</span>`).join('')}</div></div>`).join('');
+  return `<h2>${a.label}</h2>
+    <div class="addr">${a.address} · <a href="${explorer}/address/${a.address}" target="_blank" rel="noopener">explorer</a></div>
+    <div class="muted">${a.balances ? `${a.balances.tUSDT.toFixed(2)} tUSDT · ${a.balances.tWHSK.toFixed(3)} tWHSK · ${a.balances.HSK.toFixed(4)} HSK gas` : ''}${a.busy ? ' · working…' : ''}</div>
+    <div class="big ${cls}">${n === null ? '–' : n}</div>
+    <div class="muted">buys that landed on-chain for the last "Send"${fills && fills.length ? ': ' + fills.map(tx).join(' ') : ''}</div>
+    ${orders || '<div class="muted" style="margin-top:8px">No orders yet.</div>'}`;
+}
+
+async function refresh() {
+  try {
+    const s = await (await fetch('/api/state')).json();
+    explorer = s.explorer;
+    $('chatmode').innerHTML = s.chatMode === 'claude' ? 'Claude reads your message and picks one action. The executor runs it and can refuse it.' : 'Controls the Once agent with fixed commands. Type <code>help</code>.';
+    $('price').textContent = s.price ? s.price.toFixed(5) : '…';
+    $('ema').textContent = s.ema ? s.ema.toFixed(5) : '…';
+    $('decision').textContent = s.decision ? `${s.decision.action} (${s.decision.why})${s.settings.autoTrade ? '' : ' · auto off'}` : '…';
+    const last = s.compares.at(-1);
+    $('cmpstate').textContent = last ? (last.state === 'running' ? 'running…' : `done: ${last.fault}`) : '';
+    $('naive').innerHTML = agentPanel(s.agents.naive, last && last.state === 'done' ? last.fills.naive : null);
+    $('guarded').innerHTML = agentPanel(s.agents.guarded, last && last.state === 'done' ? last.fills.guarded : null);
+    const log = $('chatlog');
+    const atBottom = log.scrollTop + log.clientHeight >= log.scrollHeight - 4;
+    log.innerHTML = s.log.map((l) => `<div class="${l.who === 'you' ? 'you' : (l.who === 'Once' ? '' : 'sys')}">${l.who === 'you' ? '> ' : l.who + ': '}${l.text.replace(/</g, '&lt;')}</div>`).join('');
+    if (atBottom) log.scrollTop = log.scrollHeight;
+  } catch (e) { /* server restarting */ }
+}
+$('go').onclick = async () => {
+  await fetch('/api/compare', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ sizeUsdt: Number($('size').value), fault: $('fault').value }) });
+  refresh();
+};
+$('chat').onsubmit = async (e) => {
+  e.preventDefault();
+  const text = $('msg').value.trim(); if (!text) return;
+  $('msg').value = '';
+  await fetch('/api/chat', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
+  refresh();
+};
+setInterval(refresh, 1000); refresh();
+</script>
+</body>
+</html>

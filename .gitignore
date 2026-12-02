@@ -1,0 +1,12 @@
+node_modules/
+.wallets.json
+.env
+*.log
+video/
+# keep only the measured results of the main run
+runs/*
+!runs/main/
+runs/main/*
+!runs/main/results.json
+!runs/main/summary.md
+__pycache__/
